@@ -6,6 +6,7 @@ add_library(minisim_core
     src/Simulation.cpp
     src/MassSpringDamper.cpp
     src/EulerSolver.cpp
+    src/RK4Solver.cpp
 )
 
 target_include_directories(minisim_core PUBLIC
