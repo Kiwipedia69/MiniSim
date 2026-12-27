@@ -1,12 +1,17 @@
 #pragma once
 #include <memory>
+#include <vector>
+
+#include "minisim/IModel.hpp"
+#include "minisim/ISolver.hpp"
+#include "minisim/Sample.hpp"
 
 
 namespace minisim {
 
 class Simulation{
-    public: 
-        Simulation();
+    public:         
+        Simulation(std::unique_ptr<IModel> model, std::unique_ptr<ISolver> solver);
         ~Simulation();
 
         Simulation(const Simulation&) = delete;
@@ -17,11 +22,13 @@ class Simulation{
 
         Simulation& operator=(Simulation&&) noexcept;
 
-        void run();
+        std::vector<Sample> run(
+            const State& initialState,
+            double duration,
+            double dt
+        );
 
     private:
-        int iterations_;
-
         class Impl;
         std::unique_ptr<Impl> impl_;
 };

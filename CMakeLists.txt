@@ -4,6 +4,8 @@ project(MiniSim VERSION 0.1.0 LANGUAGES CXX)
 
 add_library(minisim_core
     src/Simulation.cpp
+    src/MassSpringDamper.cpp
+    src/EulerSolver.cpp
 )
 
 target_include_directories(minisim_core PUBLIC
