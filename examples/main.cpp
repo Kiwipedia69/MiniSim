@@ -4,9 +4,6 @@
 #include "minisim/Simulation.hpp"
 
 #include <iostream>
-#include <memory>
-#include <algorithm>
-#include <vector>
 #include <iomanip>
 
 

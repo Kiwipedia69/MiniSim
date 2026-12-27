@@ -1,5 +1,7 @@
-#include "minisim/Simulation.hpp"
 #include <iostream>
+
+#include "minisim/Simulation.hpp"
+
 
 namespace minisim {
 

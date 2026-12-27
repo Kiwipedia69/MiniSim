@@ -1,5 +1,6 @@
 #pragma once
-#include "IModel.hpp"
+
+#include "minisim/IModel.hpp"
 
 namespace minisim {
 
@@ -17,5 +18,5 @@ namespace minisim {
 
 
     };
-    
+
 }

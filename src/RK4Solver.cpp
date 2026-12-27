@@ -1,6 +1,6 @@
-#include "minisim/RK4Solver.hpp"
-
 #include <stdexcept>
+
+#include "minisim/RK4Solver.hpp"
 
 
 namespace minisim {

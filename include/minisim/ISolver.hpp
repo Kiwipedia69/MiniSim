@@ -1,7 +1,7 @@
 #pragma once
 
-#include "State.hpp"
-#include "IModel.hpp"
+#include "minisim/IModel.hpp"
+#include "minisim/State.hpp"
 
 
 namespace minisim {

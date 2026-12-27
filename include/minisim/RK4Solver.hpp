@@ -1,6 +1,6 @@
 #pragma once
 
-#include "ISolver.hpp"
+#include "minisim/ISolver.hpp"
 
 
 namespace minisim {

@@ -1,7 +1,8 @@
-#include "minisim/MassSpringDamper.hpp"
-
 #include <stdexcept>
 #include <cmath>
+
+#include "minisim/MassSpringDamper.hpp"
+
 
 namespace minisim {
 
