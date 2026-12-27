@@ -32,3 +32,26 @@ target_link_libraries(minisim_example PRIVATE
 target_compile_options(minisim_example PRIVATE
     -Wall -Wextra -Wpedantic
 )
+
+option(MINISIM_BUILD_TESTS "Build MiniSim tests" OFF)
+
+if(MINISIM_BUILD_TESTS)
+    enable_testing()
+
+    find_package(GTest CONFIG REQUIRED)
+
+    add_executable(minisim_tests
+        tests/test_mass_spring_damper.cpp
+        tests/test_euler_solver.cpp
+        tests/test_rk4_solver.cpp
+        tests/test_simulation.cpp
+    )
+
+    target_link_libraries(minisim_tests PRIVATE
+        minisim_core
+        GTest::gtest_main
+    )
+
+    include(GoogleTest)
+    gtest_discover_tests(minisim_tests)
+endif()
